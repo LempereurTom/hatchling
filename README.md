@@ -16,6 +16,11 @@
 
 *English summary below.*
 
+<p align="center">
+  <img src="docs/screenshots/main-window.png" alt="Fenêtre principale de Hatchling" width="720" /><br>
+  <img src="docs/screenshots/add-to-archive.png" alt="Fenêtre Nom et paramètres de l'archive" width="480" />
+</p>
+
 ## À quoi ça sert
 
 [HatchZip](https://github.com/xevrion/hatchzip) a une idée géniale : il **extrait une archive sur place**. Il la lit depuis la fin et la raccourcit au fur et à mesure que les fichiers sortent. Résultat : pour un jeu de 180 Go qui fait 200 Go une fois extrait, il faut un peu plus de 200 Go libres, contre 380 Go avec WinRAR ou 7-Zip.
