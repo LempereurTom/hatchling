@@ -91,6 +91,15 @@ Les deux méthodes donnent le même résultat. Hatchling s'installe pour votre c
 - le menu clic droit ;
 - une entrée dans **Paramètres > Applications**, pour le désinstaller comme n'importe quel programme.
 
+Avec [Scoop](https://scoop.sh) :
+
+```powershell
+scoop bucket add hatchling https://github.com/LempereurTom/scoop-bucket
+scoop install hatchling/hatchling
+```
+
+Scoop l'installe dans son propre dossier, avec le menu clic droit classique ; voir le [catalogue Scoop](https://github.com/LempereurTom/scoop-bucket) pour l'entrée de premier niveau sur Windows 11.
+
 ### Faut-il être administrateur ?
 
 **Non, pour tout ce qui précède.** Une seule chose demande l'autorisation administrateur, et elle est facultative : sur Windows 11, afficher Hatchling **directement** dans le menu clic droit, sans passer par « Afficher d'autres options ».
@@ -163,6 +172,8 @@ cargo clippy --workspace --all-targets --features rar -- -D warnings
 - a complete **French translation**.
 
 Download `Hatchling-x.y.z-x64.zip` from the Releases page, extract it and double-click `Installer.cmd`. No administrator rights are needed, except one optional prompt on Windows 11 to trust the project's self-signed certificate, for the top-level context menu entry.
+
+With Scoop: `scoop bucket add hatchling https://github.com/LempereurTom/scoop-bucket`, then `scoop install hatchling/hatchling`.
 
 ## Licence
 
